@@ -2,12 +2,18 @@
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
   <img src="./banner-light.svg" alt="Karmesin924" width="100%">
 </picture>
+<a href="https://karmesin924.dev/study-log">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://karmesin924.dev/api/log/card.svg?theme=dark">
+  <img src="https://karmesin924.dev/api/log/card.svg" alt="Study Log" width="100%">
+</picture>
+</a>
 
-### AI와 함께 성장하는 개발자, Karmesin924입니다.
+## AI와 함께 성장하는 개발자, Karmesin924입니다.
 
 **Engineering Notes** : [karmesin924.dev](https://karmesin924.dev)
 
-<br>
+&nbsp;
 
 #### 🧱 안정적인 서비스 운영을 지향합니다
 
@@ -24,9 +30,13 @@
 Claude Code를 동료로 두고, 설계부터 구현까지 의사결정마다 함께 토론하며 개발합니다.<br>
 AI가 내놓은 답도 원리부터 이해하고자, 배운 내용을 직접 만든 개념서에 정리하고 있습니다.
 
-<br>
+&nbsp;
 
-## Projects
+<p align="center"><img src="./divider.svg" alt="" width="100%"></p>
+
+&nbsp;
+
+# Projects
 
 <table>
 <tr>
@@ -67,15 +77,19 @@ AI가 내놓은 답도 원리부터 이해하고자, 배운 내용을 직접 만
 <h3><a href="https://karmesin924.dev/blog/projects/golfpose/">GolfPose</a></h3>
 <p>스윙 각도를 분석해 골프 자세를 교정하는 서비스</p>
 <p><b>Frontend</b></p>
-<p><img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/></p>
+<p><img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/></p>
 </td>
 <td width="50%"></td>
 </tr>
 </table>
 
-<br>
+&nbsp;
 
-## Tech Stack
+<p align="center"><img src="./divider.svg" alt="" width="100%"></p>
+
+&nbsp;
+
+# Tech Stack
 
 **Backend**<br>
 <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -90,7 +104,6 @@ AI가 내놓은 답도 원리부터 이해하고자, 배운 내용을 직접 만
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 
 **Frontend**<br>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
@@ -111,8 +124,12 @@ AI가 내놓은 답도 원리부터 이해하고자, 배운 내용을 직접 만
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
-<br>
+&nbsp;
 
-## Algorithm
+<p align="center"><img src="./divider.svg" alt="" width="100%"></p>
+
+&nbsp;
+
+# Algorithm
 
 [![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=overfitting)](https://solved.ac/profile/overfitting/)
