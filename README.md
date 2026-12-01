@@ -40,7 +40,7 @@ AI가 내놓은 답도 원리부터 이해하고자, 배운 내용을 직접 만
 <td width="50%" valign="top">
 <a href="https://karmesin924.dev/blog/projects/weblingo/"><img src="./weblingo-cover.jpg" alt="WebLingo" width="100%"/></a>
 <h3><a href="https://karmesin924.dev/blog/projects/weblingo/">WebLingo</a></h3>
-<p>300+명 강의/행사 실시간 다국어 번역 서비스 (사랑의교회 2026 WRF 담당)</p>
+<p>강의 & 행사 실시간 다국어 번역 서비스 (사랑의교회 2026 WRF 담당)</p>
 <p><b>Full-stack</b></p>
 <p><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/></p>
 </td>
