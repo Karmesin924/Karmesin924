@@ -1,69 +1,118 @@
-![HEADER](https://capsule-render.vercel.app/api?type=waving&color=0:EEFF00,100:a82da8&fontColor=FAFAB4&text=Welcome!&height=300&fontSize=60&desc=Karmein924's%20GitHub%20&descAlignY=62&descAlign=55)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img src="./banner-light.svg" alt="Karmesin924" width="100%">
+</picture>
 
-<p align="center">
-    <Strong>☁️Introduce☁️</Strong><br><br>
-    풀스택 개발자를 목표로 공부하고 있습니다! 동기부여 받으면서 재밌게 공부하고 싶습니다 😁 <br>
-    백준 온라인저지를 통해서 알고리즘 문제도 매일 풀고 있습니다 😎
-</p> 
+### AI와 함께 성장하는 개발자, Karmesin924입니다.
 
-<div align="center">
-    
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=overfitting)](https://solved.ac/profile/overfitting/)
-<img src="http://mazandi.herokuapp.com/api?handle=overfitting&theme=warm"/>
-</div>
-<br>
-<hr>
-
-<p align="center">
-    <br><Strong>💡Tech Stack💡</Strong><br><br>
-    <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white"/>
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=TypeScript&logoColor=white"/>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white"/><br>
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white"/>
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=MongoDB&logoColor=white"/><br>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/><br>
-    <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=Spring&logoColor=white"/>
-    <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=flat&logo=SpringBoot&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
-    <br>
-</p>
-<br>
-
-<p align="center">
-    <br><Strong>🧑🏻‍💻Current Studying🧑🏻‍💻</Strong><br><br>
-    <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white"/>
-    <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/>
-    <br><br>
-</p>
-<br>
-
-<p align="center">
-    <Strong>🚩What I want to learn🚩</Strong><br><br>
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Terraform-623CE4?style=flat&logo=terraform&logoColor=white"/><br>
-    <img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white"/>
-    <img src="https://img.shields.io/badge/CI/CD-2F74C0?style=flat&logo=github-actions&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
-</p>
+**Engineering Notes** : [karmesin924.dev](https://karmesin924.dev)
 
 <br>
-<p align="center">
-    <Strong>🚩에서 💡으로 바뀌는 그날까지 달립니다!!🏃</Strong>
-</p>
-<br>
-<hr>
-<div align="center">
-<h5>👑 GitHub Stats 👑</h5>
-    
-![Karmesin924's GitHub stats](https://github-readme-stats.vercel.app/api?username=Karmesin924&hide=issues&show_icons=true&theme=gruvbox)
-</div>
 
-<div align="center">
-<h5>🎨 Top Language 🎨</h5>
-    
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=karmesin924&layout=compact&theme=gruvbox)
-</div>
+#### 🧱 안정적인 서비스 운영을 지향합니다
+
+지금의 트래픽이 아니라 열 배가 됐을 때를 떠올리며 구조를 정합니다.<br>
+한 곳의 문제가 전체로 번지지 않도록 경계를 나누고, 빠르게 되돌릴 수 있는 구조를 먼저 갖춥니다.
+
+#### 🖥️ 손으로 하던 일을 디지털로 옮깁니다
+
+장부와 명부로 관리하던 업무를 웹 시스템으로 옮겨 실제로 운영하고 있습니다.<br>
+사용자의 불편을 직접 듣고, 화면과 흐름을 계속 다듬어 갑니다.
+
+#### 🤝 AI와 협업하고 공부합니다
+
+Claude Code를 동료로 두고, 설계부터 구현까지 의사결정마다 함께 토론하며 개발합니다.<br>
+AI가 내놓은 답도 원리부터 이해하고자, 배운 내용을 직접 만든 개념서에 정리하고 있습니다.
+
+<br>
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://karmesin924.dev/blog/projects/eeasel/"><img src="./eeasel-cover.webp" alt="EEASEL" width="100%"/></a>
+<h3><a href="https://karmesin924.dev/blog/projects/eeasel/">EEASEL</a></h3>
+<p>홈페이지 제작·관리 플랫폼 (ETM · CMS · 홈페이지)</p>
+<p><b>Full-stack</b></p>
+<p><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://karmesin924.dev/blog/projects/weblingo/"><img src="./weblingo-cover.jpg" alt="WebLingo" width="100%"/></a>
+<h3><a href="https://karmesin924.dev/blog/projects/weblingo/">WebLingo</a></h3>
+<p>300+명 강의/행사 실시간 다국어 번역 서비스 (사랑의교회 2026 WRF 담당)</p>
+<p><b>Full-stack</b></p>
+<p><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://karmesin924.dev/blog/projects/sgc-membership/"><img src="./sgc-cover-member-register.webp" alt="SGC Member Register" width="100%"/></a>
+<h3><a href="https://karmesin924.dev/blog/projects/sgc-membership/">SGC Member Register</a></h3>
+<p>성도 등록부터 가족·부서 정보까지 한곳에서 관리하는 교적 시스템</p>
+<p><b>Full-stack</b></p>
+<p><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://karmesin924.dev/blog/projects/sgc-noam-finance/"><img src="./sgc-cover-offering-system.webp" alt="SGC Offering System" width="100%"/></a>
+<h3><a href="https://karmesin924.dev/blog/projects/sgc-noam-finance/">SGC Offering System</a></h3>
+<p>헌금 입력과 지출 정리, 연말정산 발급까지 이어지는 재정 시스템</p>
+<p><b>Full-stack</b></p>
+<p><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://karmesin924.dev/blog/projects/golfpose/"><img src="./golfpose-cover.webp" alt="GolfPose" width="100%"/></a>
+<h3><a href="https://karmesin924.dev/blog/projects/golfpose/">GolfPose</a></h3>
+<p>스윙 각도를 분석해 골프 자세를 교정하는 서비스</p>
+<p><b>Frontend</b></p>
+<p><img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/></p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+<br>
+
+## Tech Stack
+
+**Backend**<br>
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+
+**Database**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+
+**Frontend**<br>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+
+**App**<br>
+<img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+
+**Infra**<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+
+<br>
+
+## Algorithm
+
+[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=overfitting)](https://solved.ac/profile/overfitting/)
